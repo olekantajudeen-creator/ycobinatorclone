@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  list-style-type: none;
+  text-decoration: none;
+}
+
+body {
+  background-color: #f5f5ee;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* border: 1px solid red; */
+  margin: 10px auto;
+  width: 70%;
+  gap: 1em;
+}
+.left-div {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+ul {
+  display: flex;
+  gap: 1em;
+}
+ul li a {
+  font-size: 0.8em;
+  font-weight: 200;
+  color: #000;
+}
+.left-div li a:hover {
+  color: rgb(153, 153, 250);
+}
+.logo {
+  width: 60px;
+}
+.right-div {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  padding: 20px;
+  /* border: 1px solid green; */
+}
+.right-div p {
+  font-weight: 200;
+}
+.right-div span {
+  font-weight: 600;
+}
+.right-div a {
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1.12em;
+  color: #fff;
+  background-color: #f26522;
+}
+.right-div a:hover {
+  background-color: #e54f0a;
+}
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+}
+.hero-left {
+  /* width: 50%; */
+  /* display: flex; */
+  padding: 50px;
+  /* line-height: 1.8; */
+  border: 1px solid red;
+  padding-left: 220px;
+}
+.hero-left h1 {
+  color: #f26522;
+  font-size: 3.4em;
+  font-weight: 600;
+  margin-bottom: 20px;
+  /* padding-left: 166px; */
+}
+.hero-left p {
+  margin-bottom: 30px;
+  /* padding-left: 166px; */
+  font-size: 1.2em;
+  font-weight: 100;
+}
+.hero-left a {
+  background-color: #f26522;
+  padding: 12px 44px;
+  border-radius: 8px;
+  /* width: 100px; */
+  color: #fff;
+  font-weight: 1000;
+  margin-bottom: 100px;
+  /* padding-left: 166px; */
+}
+.hero-left a:hover{
+  background-color: #FDA942;
+}
+
+
+.hero-right {
+  /* width: 50%; */
+  display: flex;
+  border: 2px solid red;
+}
+.hero-image {
+  height: 400px;
+}
+
+.maindiv {
+  border: 1px solid black;
+  width: 80%;
+  padding: 60px;
+  /* display: flex; */
+}
+
+.divs {
+  background-color: red;
+}
+.div2 {
+  background-color: orange;
+  padding: 20px;
+}

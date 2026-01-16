@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #031335;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  cursor: pointer;
+  /* border: thin solid #fff; */
+}
+.container{
+  width: 80%;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+}
+.top-nav {
+  padding: 30px;
+  background-color: #020b1d;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.left-top p {
+  color: #fff;
+  font-weight: 100;
+}
+.right-top{
+  display: flex;
+  /* justify-content: space-between;
+   */
+   gap: 4em;
+}
+.right-top p{
+  color: #fff;
+}
+.right-top p:hover{
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.left-nav {
+  display: flex;
+  gap: 1em;
+  /* justify-content: space-between; */
+  align-items: center;
+  padding: 20px;
+  /* border: thin solid orange; */
+}
+.left-nav .monie-logo {
+  width: 150px;
+}
+
+.left-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  list-style-type: none;
+  color: #fff;
+}
+.left-nav .business {
+  background-color: #36415e;
+  padding: 10px;
+  border-radius: 40px;
+}
+.right-nav {
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 4.4em;
+  align-items: center;
+  padding: 20px;
+  /* border: thin solid orangered; */
+}
+.list-items {
+  /* border: 1px solid lemonchiffon; */
+  display: flex;
+  align-items: center;
+  gap: 2em;
+  padding: 20px;
+}
+.list-items li {
+  color: #fff;
+  list-style-type: none;
+}
+.items:hover {
+  background-color: #36415e;
+  padding: 10px;
+  border-radius: 40px;
+  cursor: pointer;
+}
+.sign-in-div {
+  display: flex;
+  align-items: center;
+  gap: 1.6em;
+  /* border: 1px solid #fff; */
+  padding: 10px;
+}
+.sign-in-btn {
+  padding: 12px;
+  border: none;
+  background-color: #c3e9fd;
+  border-radius: 40px;
+  cursor: pointer;
+}
+.fa-chevron-down {
+  color: #fff;
+}
+.chevy {
+  font-size: 0.8em;
+  text-align: center;
+  padding-left: 10px;
+}

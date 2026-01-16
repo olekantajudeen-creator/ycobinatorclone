@@ -1,0 +1,54 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.rainbowcontainer {
+  border: 1px solid red;
+  width: 50%;
+  padding: 250px;
+  margin: 100px auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rainbow {
+  position: absolute;
+  border-radius: 50%;
+}
+.rainbow1 {
+  background-color: red;
+  height: 400px;
+  width: 400px;
+}
+.rainbow2 {
+  background-color: orange;
+  height: 380px;
+  width: 380px;
+}
+.rainbow3 {
+  background-color: yellow;
+  height: 360px;
+  width: 360px;
+}
+.rainbow4 {
+  background-color: green;
+  height: 340px;
+  width: 340px;
+}
+.rainbow5 {
+  background-color: blue;
+  height: 320px;
+  width: 320px;
+}
+.rainbow6 {
+  background-color: indigo;
+  height: 300px;
+  width: 300px;
+}
+.rainbow7 {
+  background-color: violet;
+  width: 280px;
+  height: 280px;
+}
